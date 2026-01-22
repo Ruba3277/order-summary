@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+   --color-bg-primary: hsl(225, 100%, 94%);
+   --bg-pattern: url('pattern-background-mobile.svg');
+   --bg-order-summary: white;
+   --heading-order-summary:#323134;
+   --para:#837f8b;
+   --plan-bg-primary:hsl(225deg 100% 98% / 63%);
+   --button-bg-color:hsl(245, 75%, 52%);
+}
+html,body{
+    height: 100%;
+}
+
+body {
+    background-color: hsl(225, 100%, 94%);
+    background-image: url('pattern-background-mobile.svg');
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+    background-position: top left;
+    font-family: 'Red Hat Display',sans-serif;
+    font-weight: 500;
+}
+
+main {
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.order-summary{
+    display: grid;
+    background-color: var(--bg-order-summary);
+    margin: clamp(1.5rem, 1vh, 2.5rem);
+    border-radius: clamp(1.45rem, 1vh, 2.5rem);
+    gap: clamp(1.5rem, 1vw, 2.5rem);
+    width: 100%;
+    text-align: center;
+    padding-bottom: clamp(2rem, 1vh, 2.5rem);
+
+}
+.order-summary .hero{
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: clamp(1.45rem, 1vh, 2.5rem) clamp(1.45rem, 1vh, 2.5rem) 0 0;
+
+}
+.order-summary h1{
+    font-size: clamp(1.3rem, 1vh, 2.5rem);
+    font-weight: 900;
+    color: var(--heading-order-summary);
+}
+.order-summary .description{
+    display: block;
+    margin: 0 clamp(2rem, 1vh, 2.5rem) 0 clamp(2rem, 1vh, 2.5rem);
+    font-size: clamp(1rem, 1vh, 2.5rem);
+    color: var(--para);
+    font-weight: 500;
+}
+.plan{
+    display: flex;
+    background-color: var(--plan-bg-primary);
+    margin: 0 clamp(1.2rem, 1vh, 2.5rem) 0 clamp(1.2rem, 1vh, 2.5rem);
+    border-radius: clamp(1rem, 1vh, 2.5rem);
+    justify-content: center;
+    padding: clamp(1rem, 1vh, 2.5rem);
+    align-items: center;
+    
+
+}
+.left img{
+    align-items: flex-start;
+}
+.plan-type{
+    display: flex;
+    flex-direction: column;
+    gap: clamp(0.1rem, 0.5vw, 2.5rem);
+    text-align: start;
+    font-size: clamp(0.7rem, 1vw, 2.5rem);
+    font-weight: 900;
+    align-items: flex-start;
+}
+
+.plan .left{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: clamp(0.8rem, 1vw, 2.5rem);
+}
+.plan h3{
+    margin-left: auto;
+}
+.plan-type p{
+    color: var(--para);
+    font-weight: 700;
+    font-size: clamp(0.9rem, 1vw, 2.5rem);
+}
+
+.plan a{
+    font-size: clamp(0.9rem, 1vw, 2.5rem);
+    color: hsl(245deg 49.97% 48.62%);
+    font-weight: 900;
+    font-size: clamp(0.85rem, 1vh, 2rem);
+
+}
+button{
+    border:none;
+    margin: 0 clamp(1.2rem, 1vh, 2.5rem) 0 clamp(1.2rem, 1vh, 2.5rem);
+    padding: clamp(1.1rem, 1vh, 2.5rem);
+    text-align: center;
+    font-family: 'Red Hat Display',sans-serif;
+    color: var(--bg-order-summary);
+    background-color: var(--button-bg-color);
+    border-radius: clamp(0.8rem, 1vh, 2.5rem);
+    font-size:clamp(1rem, 1vh, 2.5rem);
+    font-weight: 700;
+    box-shadow: 0px 17px 37px rgb(169 167 189);
+
+}
+.cancel{
+    font-size:clamp(1rem, 1vh, 2.5rem);
+    font-weight: 900;
+    color: var(--para);
+}
+/*desktop view*/
+@media screen and (min-width:48rem){
+    .order-summary{
+        width: 40%
+     }
+ 
+
+}
+@media screen and (min-width:64rem){
+    body{
+        
+        background-image: url('pattern-background-desktop.svg');
+        background-size: 100% 350px;
+        
+    }
+    .order-summary{
+        width: 23.5%;
+        gap: clamp(1rem, 1vw, 2.5rem);
+        
+        text-align: center;
+        
+    }
+    .order-summary h1{
+        padding: clamp(1.5rem, 1vh, 2.5rem) 0 0 0;
+        font-size: clamp(1.5rem, 1vh, 2.5rem);
+    }
+    .order-summary .description{
+        font-size: clamp(0.9rem, 1vh, 2.5rem);
+    }
+    .plan{
+        margin: 0 clamp(2.5rem, 1vh, 2.5rem) 0 clamp(2.5rem, 1vh, 2.5rem);
+    }
+    .left img{
+        width: calc(2% + 6vh);
+    }
+    .plan-type{
+        gap: clamp(0.1rem, 0.2vw, 2.5rem);
+    }
+    .plan-type h2{
+        font-size: clamp(0.8rem, 1vw, 2.5rem);
+        font-weight: 900;
+    }
+    .plan-type p{
+        font-size: clamp(0.7rem, 0.9vw, 2.5rem);
+    }
+    .plan a{
+        font-size: clamp(0.5rem, 0.8vw, 2.5rem);
+        
+    }
+    button{
+        margin: 0 clamp(2.5rem, 1vh, 2.5rem) 0 clamp(2.5rem, 1vh, 2.5rem);
+        padding: clamp(0.8rem, 1vh, 2.5rem);
+        font-size:clamp(0.8rem, 1vh, 2.5rem);
+        font-weight: 700;
+    }
+    .cancel{
+        font-size:clamp(0.8rem, 1vh, 2.5rem);
+    
+    }
+    a {
+        transition: opacity 0.2s ease;
+    }
+
+    a:hover {
+        opacity: 0.6;
+        text-decoration: none;
+    }
+    button:hover{
+        cursor: pointer;
+        opacity: 0.6;
+    }
+    .cancel:hover{
+        color: black;
+        font-weight: 900;
+        cursor: pointer;
+    }
+    
+
+     
+ 
+
+}
