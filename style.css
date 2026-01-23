@@ -103,7 +103,7 @@ main {
 }
 
 .plan a{
-    font-size: clamp(0.9rem, 1vw, 2.5rem);
+    
     color: hsl(245deg 49.97% 48.62%);
     font-weight: 900;
     font-size: clamp(0.85rem, 1vh, 2rem);
@@ -187,14 +187,15 @@ button{
         font-size:clamp(0.8rem, 1vh, 2.5rem);
     
     }
-    a {
+    .plan a {
         transition: opacity 0.2s ease;
     }
-
+    
     a:hover {
         opacity: 0.6;
         text-decoration: none;
     }
+
     button:hover{
         cursor: pointer;
         opacity: 0.6;
@@ -209,4 +210,11 @@ button{
      
  
 
+
+}
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
 }
